@@ -38,7 +38,7 @@
 ## 🚀 在线体验
 
 点击下方链接即可开始游戏：
-[🎮 点击进入游戏]（https://g8cdzx23d8.coze.site）
+[🎮 点击进入游戏]（[https://g8cdzx23d8.coze.site](https://1b7405ba-1c59-41cb-a623-053546d578f6.dev.coze.site/)）
 
 ---
 
